@@ -115,7 +115,7 @@ export function PaperGuideModal({
               laboratory. Select any section below to jump straight to its live simulation.
             </p>
             <a
-              href="/assets/aistudio/2611.34924_4fb9c108.pdf"
+              href={`${import.meta.env.BASE_URL}assets/aistudio/2611.34924_4fb9c108.pdf`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-[40px] items-center gap-2 rounded-lg border border-sky-500/40 bg-sky-500/15 px-4 py-2 text-xs font-medium text-sky-200 transition-colors hover:bg-sky-500/25 whitespace-nowrap shrink-0"
